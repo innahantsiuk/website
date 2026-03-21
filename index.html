@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mountain Adventures</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- menu --> 
+  <section class="image">
+    <div class="content">
+      <header>
+
+        <div class="logo">MOUNTAIN ADVENTURES</div>
+        <nav>
+          <a href="#" data-page="home" class="active">GŁÓWNA</a>
+          <a href="#" data-page="tours">O WYCIECZKACH</a>
+          <a href="#" data-page="galeria">GALERIA</a>
+          <a href="#" data-page="contact">KONTAKT</a>
+        </nav>
+      </header>
+      <div class="hero-text">
+        <h1>Witaj w Mountain Adventures</h1>
+        <p>Odkryj niesamowite wycieczki w góry z nami!</p>
+        <button id="joinBtn">Dołącz do nas</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- główna -->
+  <section id="home" class="page-section active">
+    <div class="categories">
+      <h2>Nasze Najlepsze Kierunki</h2>
+      <div class="category-grid">
+
+        <div class="category-card1" data-tour="szlak">
+          <div class="blok-2">
+             <h3>Szlak Przygody</h3>
+             <p>Wędrówka po najpiękniejszych górskich ścieżkach.</p>
+             <p>Więcej informacji po kliknięciu.</p> 
+          </div>
+        </div>
+
+        <div class="category-card2" data-tour="noc">
+          <div class="blok-2">
+            <h3>Górska Noc</h3>
+            <p>Magiczna wyprawa z noclegiem pod gwiazdami.</p>
+            <p>Więcej informacji po kliknięciu.</p> 
+          </div>
+        </div>
+
+        <div class="category-card3" data-tour="zima">
+          <div class="blok-2">
+            <h3>Bieszczady</h3>
+            <p>Zimowa przygoda w ośnieżonych szczytach.</p>
+            <p>Więcej informacji po kliknięciu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="about-us">
+  <div class="about-us-text">
+    <h3>O nas</h3>
+    <p>
+      Góry to dla nas nie tylko kierunek podróży - to styl życia.  
+      Każda wyprawa to nowa opowieść, pełna emocji, przygód i niezapomnianych widoków.  
+      Od lat prowadzimy ludzi przez szlaki natury, pokazując jej piękno i ucząc szacunku do niej.
+    </p>
+    <p>
+      Nasza ekipa to doświadczeni przewodnicy i pasjonaci, którzy zadbają o Twoje bezpieczeństwo i komfort.
+      Wierzymy, że najlepsze wspomnienia powstają z autentycznych doświadczeń - dlatego tworzymy wyprawy z duszą.
+    </p>
+  </div>
+  <div class="about-us-image">
+    <img src="galeria/zima.jpg" alt="Górska ekipa">
+  </div>
+</div>
+
+    <div class="separator"></div>
+
+<div class="reviews">
+      <h3>Opinie klientów</h3>
+      <div class="review-grid">
+        <div class="review-card">
+        <p>„Niesamowite doświadczenie! Przewodnicy byli bardzo profesjonalni, a widoki zapierały dech w piersiach. Polecam każdemu, kto chce poczuć magię gór.”</p>
+        <div class="review-author">- Anna K.</div>
+      </div>
+
+       <div class="review-card">
+        <p>„Wycieczka 'Górska Noc' to było coś wyjątkowego. Spędzić noc pod gwiazdami w górach - marzenie spełnione! Organizacja na najwyższym poziomie.”</p>
+        <div class="review-author">- Marek W.</div>
+      </div>
+
+        <div class="review-card">
+        <p>„Chciałem tylko trochę się przejść po górach, a wróciłem z bicepsami jak Pudzian 💪 Polecam każdemu, kto chce połączyć przyjemne z pożytecznym!”</p>
+        <div class="review-author">- Patryk N.</div>
+      </div>
+
+        <div class = "review-card">
+        <p>„W namiocie było cieplej niż w moim mieszkaniu zimą, - haha. Organizacja na medal, śniadania smaczniejsze niż w hotelach! Polecam!”</p>
+      <div class = "review-author"> - Katarzyna K.</div>
+     </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- strona o wycieczkach -->
+  <section id="tours" class="page-section">
+    <div class="tours-details">
+       <h2>O Wycieczkach</h2>
+      <div id="szlak" class="tour-block">
+        <img class="tour-image" src="galeria/Capitol-Peak-1600px-DMP-Website.jpg" alt="Szlak Przygody" />
+        <div class="tour-info">
+          <h3>Szlak Przygody</h3>
+          <p>Idealna propozycja dla osób, które pragną oderwać się od codziennego zgiełku i zrelaksować się na łonie natury. Łatwa, malownicza trasa wśród karpackich wzgórz, pachnących łąk i górskich strumieni. Przystanki na zdjęcia, 
+            odpoczynek przy herbacie z termosu i opowieści przewodnika o lokalnych legendach.</p>
+          <p>W cenie: transport, lekki lunch, opieka przewodnika, ubezpieczenie, pamiątkowy magnes.</p>
+         <p class="price">Cena: 1200 zł / 5 dni</p> 
+        </div> 
+      </div>
+
+      <div id="noc" class="tour-block">
+        <img class="tour-image" src="galeria/photo-1727946265721-c224a52ec71c.jpeg" alt="Górska Noc" />
+        <div class="tour-info">
+          <h3>Górska Noc</h3>
+          <p>Dla tych, którzy pragną poczuć prawdziwy klimat gór! Dwudniowa wyprawa z noclegiem w namiotach lub schronisku. 
+            Wieczorne ognisko, kolacja pod gołym niebem, a rano budzi Cię śpiew ptaków i zapach świeżego powietrza. 
+            Trasa średniej trudności, z pięknymi widokami i niezapomnianą atmosferą.</p>
+          <p>W cenie: transport, wyżywienie (kolacja i śniadanie), namiot lub tarp, przewodnik, śpiwór i mata, czołówka + zapasowe baterie, ubezpieczenie.</p>
+          <p class="price">Cena: 1350 zł / 5 dni</p>
+      </div>
+    </div>
+
+      <div id="zima" class="tour-block">
+       <img class="tour-image" src="galeria/07e3fdb8ed67df227428178ab71bfda7.jpeg" alt="Zimowy Oddech" />
+       <div class="tour-info">
+          <h3>Bieszczady</h3>
+          <p>Kochasz śnieg i góry? Ten jednodniowy zimowy trekking po Karpatach to doskonały sposób na aktywne spędzenie dnia! Przemierzamy bajkowe lasy pokryte śniegiem, zdobywamy lekki szczyt i podziwiamy zimowe panoramy. Ciepła herbata przy ogniu na zakończenie - gwarantowana!</p>
+          <p>W cenie: transport, gorący napój, przewodnik, ubezpieczenie, apteczka, raki (do chodzenia po lodzie), kijki trekkingowe, ciepłe skarpetki jako prezent :).</p>
+          <p class="price">Cena: 1250 zł / 5 dni</p>
+      </div>
+    </div>
+</div>
+</section>
+
+ <!-- strona kontakt -->
+<section id="contact" class="page-section">
+  <div class="contact-wrapper">
+    <h2>Skontaktuj się z nami</h2>
+    <p class="contact-subtitle">Masz pytania? Chętnie odpowiemy!</p>
+    
+    <div class="contact-grid">
+      <form class="contact-form">
+        <label for="name">Imię i nazwisko</label>
+        <input type="text" id="name" name="name" placeholder="Wpisz swoje imię..." required>
+
+        <label for="email">Adres email</label>
+        <input type="email" id="email" name="email" placeholder="Twój adres email..." required>
+
+        <label for="message">Wiadomość</label>
+        <textarea id="message" name="message" placeholder="Napisz wiadomość..." rows="6" required></textarea>
+
+        <button type="submit">Wyślij wiadomość</button>
+      </form>
+
+      <div class="contact-info">
+        <h3>Dane kontaktowe</h3>
+        <p><strong>Email:</strong> kontakt@mountainadventures.pl</p>
+        <p><strong>Telefon:</strong> +48 123 456 789</p>
+        <p><strong>Adres:</strong> ul. Górska 7, 00-001 Zakopane</p>
+
+       <div class="mapa" style="margin-top: 40px;">
+        <iframe 
+         src="https://www.google.com/maps?q=ul.+Górska+7,+Zakopane,+Poland&z=12&output=embed" 
+         width="100%" 
+         heigh="400"
+         style="border:0;" 
+         allowfullscreen="" 
+         loading="lazy" 
+         referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+       </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- strona galeria -->
+<section id="galeria" class="page-section">
+  <h2 style="text-align:center; font-size:32px; margin-bottom:30px; animation: fadeInUp 1s ease;">Nasza Galeria</h2>
+
+  <div class="carousel-wrapper">
+    <button class="carousel-btn left">&#10094;</button>
+    <div class="carousel">
+      <img src="galeria/giewont.JPG" />
+      <img src="galeria/giewont01.jpeg" />
+      <img src="galeria/galeria3.jpg" />
+      <img src="galeria/galeriaG.jpg" />
+      <img src="galeria/ddd620cdb366.jpg" />
+      <img src="galeria/kasprowy_wierch.jpg" />
+      <img src="galeria/zima.jpg" />
+      <img src="galeria/rysy.webp" />
+      <img src="galeria/rysy01.JPG" />
+      <img src="galeria/rysy02.jpg" />
+    </div>
+    <button class="carousel-btn right">&#10095;</button>
+  </div>
+</section>
+
+<div id="lightbox" style="display:none;">
+  <div id="lightbox-bg"></div>
+  <img id="lightbox-img" src="" alt="powiększone zdjęcie">
+</div>
+
+</body> 
+<script>
+  const navLinks = document.querySelectorAll('nav a');
+  const sections = document.querySelectorAll('.page-section');
+
+  function showPage(pageId) {
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.dataset.page === pageId);
+    });
+
+    sections.forEach(section => {
+      section.classList.toggle('active', section.id === pageId);
+    });
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const pageId = link.dataset.page;
+      showPage(pageId);
+    });
+  });
+
+  document.querySelectorAll('[data-tour]').forEach(card => {
+    card.addEventListener('click', () => {
+      const tourId = card.dataset.tour;
+      showPage('tours');
+
+      const targetTour = document.getElementById(tourId);
+      if (targetTour) {
+        targetTour.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  const joinBtn = document.getElementById('joinBtn');
+  if (joinBtn) {
+    joinBtn.addEventListener('click', () => {
+      showPage('contact');
+    });
+  }
+
+    const carousel = document.querySelector('.carousel');
+  const btnLeft = document.querySelector('.carousel-btn.left');
+  const btnRight = document.querySelector('.carousel-btn.right');
+
+  btnLeft.addEventListener('click', () => {
+    carousel.scrollBy({ left: -320, behavior: 'smooth' });
+  });
+
+  btnRight.addEventListener('click', () => {
+    carousel.scrollBy({ left: 320, behavior: 'smooth' });
+  });
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const lightboxBg = document.getElementById('lightbox-bg');
+
+document.querySelectorAll('.carousel img').forEach(img => {
+  img.addEventListener('click', () => {
+    lightboxImg.src = img.src;
+    lightbox.style.display = 'flex';
+  });
+});
+
+lightboxBg.addEventListener('click', () => {
+  lightbox.style.display = 'none';
+  lightboxImg.src = '';
+});
+
+</script>
+</html>
